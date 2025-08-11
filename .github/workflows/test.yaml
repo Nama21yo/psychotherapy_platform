@@ -45,7 +45,7 @@ jobs:
         run: npx prisma generate --schema=src/prisma/schema.prisma
 
       - name: Run migrations
-        run: npx prisma migrate deploy --schema=src/schema.prisma
+        run: npx prisma migrate deploy --schema=src/prisma/schema.prisma
 
       - name: Run tests
         run: npm test
